@@ -7,7 +7,13 @@
     .navbar .mega-menu .res-cards {
         row-gap: 16px;
     }
-
+    nav .navbar-nav .nav-link,
+    nav .navbar-nav .nav-link:hover,
+    nav .navbar-nav .nav-link.active,
+    nav .navbar-nav .nav-link.show {
+        background-size: 0 0;
+        transition: none;
+    }
     .title h1 {
         font-size: 25px;
     }
